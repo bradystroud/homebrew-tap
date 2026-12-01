@@ -1,6 +1,6 @@
 cask "browser" do
-  version "0.1.17"
-  sha256 "f72b0a12ca73fe24e4a9725b7685f48546616429517d2e5326e4a05fb9688c8d"
+  version "0.1.18"
+  sha256 "9f9e27245c54637fa8faa70d27921e72c4383b840e672028026eab3f31feb2f1"
 
   url "https://github.com/bradystroud/browser/releases/download/v#{version}/Browser-#{version}.dmg"
   name "Browser"
