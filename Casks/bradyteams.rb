@@ -1,6 +1,6 @@
 cask "bradyteams" do
-  version "1.0.8"
-  sha256 "a72d11f29b08549da951f46239b4623885a03da6c1cd3dbfce27183876be17f1"
+  version "1.0.9"
+  sha256 "55c1814761631f31fe5d9f82d848735d4d74fa7e0c2b6a55cec09d2f334a701f"
 
   url "https://github.com/bradystroud/BradyTeams/releases/download/v#{version}/bradyteams-#{version}-macos-arm64.zip"
   name "BradyTeams"
